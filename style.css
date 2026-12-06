@@ -69,6 +69,8 @@ h2 i { font-style: normal; color: var(--accent); margin-right: 14px; }
 /* Contact */
 .contact { padding-bottom: 96px; }
 .mail { font-size: clamp(26px, 5vw, 52px); font-weight: 700; letter-spacing: -.03em; border-bottom: 2px solid var(--accent); }
+.mail { display: inline-flex; align-items: center; gap: 0.35em; }
+.mail .li { width: 0.85em; height: 0.85em; color: #0a66c2; flex: none; }
 .mail span { color: var(--accent); display: inline-block; transition: transform .2s; }
 .mail:hover span { transform: translateX(8px); }
 .links { margin-top: 24px; font: 14px var(--mono); }
